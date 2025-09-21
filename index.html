@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tejas R Dalal - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(180deg, #e2b77a 0%, #f7e0c1 100%);
+      color: #333;
+    }
+    .header {
+      text-align: center;
+      padding: 0;
+      background: none;
+    }
+    .header-img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 0 0 20px 20px;
+    }
+    .name-title {
+      margin-top: -60px;
+      background: rgba(255,255,255,0.8);
+      display: inline-block;
+      padding: 20px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    }
+    .name-title h1 {
+      margin: 0;
+      color: #2d2d6e;
+      font-size: 2.2em;
+    }
+    .name-title h2 {
+      margin: 8px 0 0 0;
+      font-size: 1.1em;
+      color: #444;
+      font-weight: normal;
+    }
+    .intro {
+      margin: 24px auto 0 auto;
+      max-width: 700px;
+      text-align: center;
+      font-size: 1.05em;
+      color: #444;
+    }
+    .portfolio-section {
+      margin: 40px auto 0 auto;
+      max-width: 900px;
+      text-align: center;
+    }
+    .portfolio-section h2 {
+      color: #2d2d6e;
+      margin-bottom: 18px;
+    }
+    .portfolio-cards {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      width: 260px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-bottom: 1px solid #eee;
+    }
+    .card-content {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .card-title {
+      font-weight: bold;
+      color: #2d2d6e;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 0.98em;
+      color: #555;
+      margin-bottom: 12px;
+      min-height: 40px;
+    }
+    .card-btn {
+      background: #2d2d6e;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 7px 18px;
+      font-size: 0.98em;
+      cursor: pointer;
+      text-decoration: none;
+      margin-bottom: 8px;
+      transition: background 0.2s;
+    }
+    .card-btn:hover {
+      background: #4b4bb7;
+    }
+    .skills-section {
+      margin: 40px auto 0 auto;
+      max-width: 700px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 14px;
+      padding: 32px 24px 24px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .skills-section h3 {
+      color: #2d2d6e;
+      margin-bottom: 12px;
+      font-size: 1.2em;
+    }
+    .skill-tags {
+      margin-bottom: 18px;
+    }
+    .skill-tag {
+      display: inline-block;
+      background: #e2b77a;
+      color: #2d2d6e;
+      border-radius: 6px;
+      padding: 3px 10px;
+      margin: 2px 4px;
+      font-size: 0.95em;
+      font-weight: bold;
+    }
+    .skills-list, .career-list {
+      text-align: left;
+      margin: 0 auto 18px auto;
+      max-width: 500px;
+      font-size: 1em;
+    }
+    .skills-list li, .career-list li {
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .career-title {
+      font-weight: bold;
+      color: #2d2d6e;
+      margin-top: 18px;
+      margin-bottom: 6px;
+    }
+    .education-section {
+      margin-top: 18px;
+      margin-bottom: 12px;
+    }
+    .edu-title {
+      font-weight: bold;
+      color: #2d2d6e;
+    }
+    .edu-link {
+      color: #2d2d6e;
+      text-decoration: underline;
+      font-size: 0.98em;
+    }
+    .contact-section {
+      margin-top: 18px;
+      margin-bottom: 12px;
+    }
+    .contact-link {
+      color: #e67e22;
+      text-decoration: underline;
+    }
+    .footer-img {
+      width: 100%;
+      max-height: 90px;
+      object-fit: cover;
+      border-radius: 0 0 14px 14px;
+      margin-top: 24px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.95em;
+      color: #888;
+      margin: 10px 0 18px 0;
+    }
+    @media (max-width: 900px) {
+      .portfolio-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="City View" class="header-img">
+    <div class="name-title">
+      <h1>Tejas R Dalal</h1>
+      <h2>Software Developer, System Analyst</h2>
+    </div>
+    <div class="intro">
+      I am a software developer from Paris and now I live in the San Francisco Bay Area. After I graduated from M.C.A, Nasik with a degree in Information Technology, I have been working on interesting projects that bring the world together. Here’s a portfolio of some of my work. I hope you enjoy them!
+    </div>
+  </div>
+
+  <div class="portfolio-section">
+    <h2>Portfolio</h2>
+    <div class="portfolio-cards">
+      <div class="card">
+        <img src="https://user-images.githubusercontent.com/placeholder/eurorbit.jpg" alt="EurOrbit">
+        <div class="card-content">
+          <div class="card-title">EurOrbit</div>
+          <div class="card-desc">Weather Forecast written in JavaScript</div>
+          <a href="#" class="card-btn">Try it Out</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://user-images.githubusercontent.com/placeholder/vectorart.jpg" alt="Vector Art">
+        <div class="card-content">
+          <div class="card-title">Illustrator Vector Art</div>
+          <div class="card-desc">Traced from Paper and Colored</div>
+          <a href="#" class="card-btn">Take a Closer Look</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://user-images.githubusercontent.com/placeholder/github.jpg" alt="GitHub">
+        <div class="card-content">
+          <div class="card-title">GitHub</div>
+          <div class="card-desc">Take a look at my other projects on GitHub</div>
+          <a href="#" class="card-btn">Go to my GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skills-section">
+    <h3>Skill Summary</h3>
+    <div class="skill-tags">
+      <span class="skill-tag">HTML</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">Photoshop</span>
+      <span class="skill-tag">JAVA</span>
+      <span class="skill-tag">Spring Boot</span>
+      <span class="skill-tag">Flink</span>
+    </div>
+    <ul class="skills-list">
+      <li>★ Full stack web developer</li>
+      <li>★ Mobile application developer for iOS and Android</li>
+      <li>★ Graphic designer with Adobe Suite</li>
+    </ul>
+    <div class="career-title">
+  <img src="images/career.png" alt="Career Icon" style="height: 1.5em; vertical-align: middle; margin-right: 8px;">
+  Career Highlights
+</div>
+    <ul class="career-list">
+      <li><b>City and County of San Francisco</b><br>
+        Software Developer, System Analyst</li>
+      <li>★ Develop emergency mobile and web applications<br>
+        ★ Analyze historical data on natural disasters</li>
+      <li><b>Les Écoles De Temps Satellite HQ</b><br>
+        Technology Intern</li>
+      <li>★ Developed firmware for communication satellites<br>
+        ★ Assured software performance and data integrity</li>
+    </ul>
+    <div class="education-section">
+      <div class="edu-title">
+        <img src="images/education.png" alt="Education Icon" style="height: 1.5em; vertical-align: middle; margin-right: 8px;">
+        Education</div>
+      M.C.A, Nasik<br>
+      Bachelor of Digital Science<br>
+      <a href="#" class="edu-link">Visit ArgoParisTech</a>
+    </div>
+    <div class="contact-section">
+      <div class="edu-title">
+        <img src="images/contact.png" alt="Contact Icon" style="height: 1.5em; vertical-align: middle; margin-right: 8px;">
+        Contact</div>
+      Email: <a href="mailto:tejas@abcdecity.com" class="contact-link">tejas@abcdecity.com</a><br>
+      LinkedIn: <a href="#" class="contact-link">Tejas R Dalal</a>
+    </div>
+  </div>
+  <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=900&q=80" alt="Paris Footer" class="footer-img">
+  <div class="footer">
+    © Copyright 2025 Tejas R Dalal
+  </div>
+</body>
+</html>
